@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&family=Roboto+Mono&display=swap');
+
+:root{
+
+--branco:white;
+--cor-de-fundo:#00162E;
+--fundo-senha:#00244D;
+--fundo-texto:#001E40;
+--borda:#0075FF;
+
+--roboto:'Roboto',sans-serif;
+--roboto-mono:'Roboto Mono',monospace;
+
+}
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+body{
+
+background:var(--cor-de-fundo);
+color:white;
+font-family:var(--roboto);
+
+}
+
+.conteudo{
+
+max-width:1200px;
+margin:auto;
+padding:30px;
+
+}
+
+.conteudo-titulo{
+
+text-align:center;
+
+}
+
+.titulo-principal{
+
+font-family:var(--roboto-mono);
+font-size:36px;
+
+}
+
+.titulo-secundario{
+
+margin-top:10px;
+
+}
+
+.conteudo-senha{
+
+background:var(--fundo-senha);
+padding:20px;
+margin-top:40px;
+border-bottom:5px solid var(--borda);
+
+}
+
+#campo-senha{
+
+width:100%;
+font-size:35px;
+background:none;
+border:none;
+color:white;
+margin-top:10px;
+outline:none;
+
+}
+
+.parametro{
+
+margin-top:30px;
+padding:20px;
+background:var(--fundo-texto);
+border:2px solid var(--borda);
+
+}
+
+.parametro-coluna__senha{
+
+display:flex;
+justify-content:space-between;
+gap:40px;
+flex-wrap:wrap;
+
+}
+
+.parametro-senha{
+
+flex:1;
+min-width:250px;
+
+}
+
+.parametro-senha__titulo{
+
+margin-bottom:15px;
+
+}
+
+.parametro-senha-botoes{
+
+display:flex;
+align-items:center;
+
+}
+
+.parametro-senha__botao{
+
+width:40px;
+height:40px;
+background:#0075FF;
+border:none;
+color:white;
+font-size:24px;
+cursor:pointer;
+
+}
+
+.parametro-senha__texto{
+
+margin:0 20px;
+font-size:22px;
+
+}
+
+label{
+
+display:block;
+margin:10px 0;
+
+}
+
+#forca{
+
+font-size:25px;
+font-weight:bold;
+color:#00ff66;
+
+}
+.checkbox{
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.barra{
+    width: 100%;
+    height: 12px;
+    background-color: #0B2A52;
+    border-radius: 10px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.forca{
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.fraca,
+.media,
+.forte{
+    flex: 1;
+    height: 10px;
+    background-color: #0B2A52;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.entropia,
+.tempo{
+    margin-top: 12px;
+    font-size: 18px;
+}
+
+#entropia,
+#tempo{
+    font-weight: bold;
+    color: #00D4FF;
+}
+
+.parametro-senha label{
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.parametro-senha__botao:hover{
+    background-color: #005fd1;
+}
+
+.parametro-senha__botao:active{
+    transform: scale(0.95);
+}
+
+@media screen and (max-width:768px){
+
+    .parametro-coluna__senha{
+        flex-direction: column;
+    }
+
+    .parametro-senha{
+        width:100%;
+    }
+
+    #campo-senha{
+        font-size:24px;
+    }
+
+    .titulo-principal{
+        font-size:30px;
+    }
+
+}
